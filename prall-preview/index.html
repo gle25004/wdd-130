@@ -3,61 +3,93 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Fun activities and places to explore in Rexburg, Idaho.">
+  <meta name="description" content="Find BYU-Idaho activities, local favorites, and fun places to visit in Rexburg, Idaho.">
   <title>Home | Rexburg Fun</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<header>
-  <div class="header-inside">
-    <a class="site-title" href="index.html"><img src="../prall/images/logo.png" alt="Rexburg Fun logo"> Rexburg Fun</a>
+<body><header class="site-header">
+  <div class="nav-container">
+    <a class="brand" href="index.html">
+      <img src="../prall/images/logo.png" width="43" height="43" alt="">
+      <span>Rexburg <strong>Fun!</strong></span>
+    </a>
     <nav aria-label="Main navigation">
       <a href="index.html" aria-current="page">Home</a>
-      <a href="byui.html">BYU-I</a>
-      <a href="local.html">Local</a>
+      <a href="byui.html">BYU-I Activities</a>
+      <a href="local.html">Local Places</a>
     </nav>
   </div>
 </header>
 <main>
-  <section>
-    <div class="home-hero">
-      <img src="https://images.unsplash.com/photo-1679323215742-609e6453a343?auto=format&amp;fit=crop&amp;w=1500&amp;q=85" alt="The Rexburg Idaho Temple and city lights at night">
-      <h1>Rexburg</h1>
+  <section class="hero container">
+    <div class="hero-text">
+      <p class="eyebrow">HELLO FROM REXBURG, IDAHO ✦</p>
+      <h1>Find your <span>fun</span> in Rexburg!</h1>
+      <p class="hero-lead">Not sure what to do this weekend? We've got a few ideas for you.</p>
+      <p>From things happening on campus to places around town, there is more to Rexburg than you might think.</p>
+      <div class="hero-buttons">
+        <a class="button" href="#explore">See what to do ↓</a>
+        <a class="simple-link" href="byui.html">BYU-I events →</a>
+      </div>
     </div>
-    <p class="photo-credit center">Photo by <a href="https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-95M9KXPsAkI" target="_blank" rel="noopener noreferrer">Rick Robinson on Unsplash</a></p>
+    <figure class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1679323215742-609e6453a343?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Rexburg Idaho Temple and city lights at night" width="720" height="520">
+      <figcaption>Rexburg at night · <a href="https://unsplash.com/photos/an-aerial-view-of-a-city-at-night-95M9KXPsAkI" target="_blank" rel="noopener noreferrer">Rick Robinson / Unsplash</a></figcaption>
+    </figure>
   </section>
-  <section class="home-welcome">
-    <h2>Welcome to Rexburg!</h2>
-    <p>Whether you are visiting, new in town, or have lived here for a while, this website is here to help you have fun. It can be hard to decide what to do on the weekend, but there are actually a lot of things to do in Rexburg!</p>
-    <ul>
-      <li>Outside activities</li>
-      <li>BYU-I activities</li>
-      <li>Places to visit</li>
-      <li>And more!</li>
-    </ul>
-    <p>We hope you enjoy exploring Rexburg and the places around it.</p>
+
+  <section class="welcome container">
+    <div class="section-title">
+      <p class="eyebrow">A QUICK INTRODUCTION</p>
+      <h2>Welcome to Rexburg!</h2>
+    </div>
+    <div>
+      <p>Whether you're just visiting, moved here for college, or have lived here for years, it's always nice to have some ideas for things to do.</p>
+      <p>This website is here to help you explore BYU-I activities, outdoor spots, local shops, restaurants, and more. Grab some friends and try something new!</p>
+    </div>
   </section>
-  <section class="home-columns" aria-label="Things to explore">
-    <article class="home-card">
-      <a href="byui.html"><img class="byui-logo" src="../prall/images/byui-logo-sharp.svg" alt="BYU-Idaho logo"></a>
-      <h2><a href="byui.html">BYU-I Activities</a></h2>
-      <p>BYU-Idaho has lots of fun things going on. You can go to concerts, dances, devotionals, and meet new people.</p>
-      <p><a href="byui.html">See what is happening on campus</a></p>
-    </article>
-    <article class="home-card local">
-      <a href="local.html"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Rexburg%2C_Idaho_%281164625661%29.jpg" alt="Street in downtown Rexburg"></a>
-      <h2><a href="local.html">Local Events</a></h2>
-      <p>Don't forget to explore the local parks, restaurants, shops, and other places around town!</p>
-      <p><a href="local.html">Explore local places</a></p>
-      <p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Rexburg,_Idaho_(1164625661).jpg" target="_blank" rel="noopener noreferrer">Ken Lund</a>, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 2.0</a></p>
-    </article>
+
+  <section class="explore-bg" id="explore">
+    <div class="container">
+      <div class="center-heading">
+        <p class="eyebrow">YOUR WEEKEND STARTS HERE</p>
+        <h2>What sounds fun?</h2>
+        <p>Pick a place to start exploring.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <a class="feature-picture byui-picture" href="byui.html"><img src="../prall/images/byui-logo-sharp.svg" alt="BYU-Idaho logo" width="360" height="216" loading="lazy"></a>
+          <div class="feature-copy">
+            <p class="card-tag">ON CAMPUS</p>
+            <h3>BYU-I Activities</h3>
+            <p>Concerts, dances, sports, devotionals, and more fun ways to meet people at school.</p>
+            <a class="card-button" href="byui.html">See campus activities →</a>
+          </div>
+        </article>
+        <article class="feature-card">
+          <a class="feature-picture local-picture" href="local.html"><img src="../prall/images/local-original.jpeg" alt="Colorful illustration with American flags over a busy street" width="900" height="500" loading="lazy"></a>
+          <div class="feature-copy">
+            <p class="card-tag">AROUND TOWN</p>
+            <h3>Local Places</h3>
+            <p>Find parks, restaurants, shops, and places to hang out when you want to get off campus.</p>
+            <a class="card-button" href="local.html">Explore Rexburg →</a>
+          </div>
+        </article>
+      </div>
+    </div>
   </section>
-</main>
-<footer>
-  <div class="footer-inner">
-    <div><strong>Rexburg Fun</strong><p>A WDD130 website project</p></div>
-    <div class="footer-links"><a href="https://www.facebook.com/BYUID/" target="_blank" rel="noopener noreferrer">BYU-I Facebook</a> <a href="https://www.facebook.com/CityofRexburg/" target="_blank" rel="noopener noreferrer">City of Rexburg</a></div>
+
+  <section class="tip container">
+    <div>
+      <h2>A few things to try</h2>
+      <p>Get outdoors, visit a new restaurant, bring a friend to a campus event, or find somewhere new to explore.</p>
+    </div>
+    <div class="tip-list"><span>☀ Outdoors</span><span>♫ Campus events</span><span>★ Local favorites</span></div>
+  </section>
+</main><footer class="site-footer">
+  <div class="footer-content">
+    <div><strong>Rexburg Fun!</strong><p>Fun ideas for students, visitors, and locals.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="byui.html">BYU-I</a><a href="local.html">Local</a></div>
   </div>
-</footer>
-</body>
-</html>
+  <p class="copyright">© 2026 Rexburg Fun · WDD130 student project</p>
+</footer></body></html>

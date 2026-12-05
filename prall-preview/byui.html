@@ -3,33 +3,43 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="BYU-Idaho campus events and activities in Rexburg.">
+  <meta name="description" content="Discover events, concerts, dances, and sports at BYU-Idaho.">
   <title>BYU-I Activities | Rexburg Fun</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<header>
-  <div class="header-inside">
-    <a class="site-title" href="index.html"><img src="../prall/images/logo.png" alt="Rexburg Fun logo"> Rexburg Fun</a>
+<body><header class="site-header">
+  <div class="nav-container">
+    <a class="brand" href="index.html">
+      <img src="../prall/images/logo.png" width="43" height="43" alt="">
+      <span>Rexburg <strong>Fun!</strong></span>
+    </a>
     <nav aria-label="Main navigation">
-      <a href="index.html">Home</a><a href="byui.html" aria-current="page">BYU-I</a><a href="local.html">Local</a>
+      <a href="index.html">Home</a>
+      <a href="byui.html" aria-current="page">BYU-I Activities</a>
+      <a href="local.html">Local Places</a>
     </nav>
   </div>
 </header>
-<main>
-  <h1 class="page-title">Brigham Young University Idaho!</h1>
-  <p class="subtitle">Here are some fun activities and events on campus.</p>
-  <section class="byui-top">
+<main class="container inside-page">
+  <section class="page-top byui-top">
     <div>
-      <h2>Campus Events</h2>
-      <p>There are always different activities happening at BYU-I. You can find more events and check times on the <a href="https://www.byui.edu/calendar/" target="_blank" rel="noopener noreferrer">BYU-I calendar</a>.</p>
-      <p class="small-note">These dates are from the site plan and may have changed.</p>
+      <p class="eyebrow">STUDENT LIFE</p>
+      <h1>Fun things to do at <span>BYU-I!</span></h1>
+      <p>College isn't just about classes. Try a dance, go to a concert, or find an event to go to with friends.</p>
+      <a class="button" href="https://www.byui.edu/calendar/" target="_blank" rel="noopener noreferrer">See BYU-I calendar ↗</a>
     </div>
-    <div class="table-scroll">
+    <div class="page-top-picture logo-background">
+      <img src="../prall/images/byui-logo-sharp.svg" alt="BYU-Idaho logo" width="400" height="240">
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="section-heading"><p class="eyebrow">MARK YOUR CALENDAR</p><h2>Campus events</h2><p>Here are some events from the original site plan. Check the <a href="https://www.byui.edu/calendar/" target="_blank" rel="noopener noreferrer">official calendar</a> for current dates.</p></div>
+    <div class="table-wrap">
       <table>
-        <thead><tr><th scope="col">Events</th><th scope="col">Dates</th></tr></thead>
+        <thead><tr><th scope="col">Event</th><th scope="col">When</th></tr></thead>
         <tbody>
-          <tr><td>Weekly Devotional</td><td>Tuesdays at 11:30 AM</td></tr>
+          <tr><td>Weekly Devotional</td><td>Tuesdays, 11:30 AM</td></tr>
           <tr><td>Steve Young Devotional</td><td>November 17, 2026</td></tr>
           <tr><td>Campus Christmas</td><td>November 20, 2026</td></tr>
           <tr><td>A BYU-Idaho Christmas featuring Gentri</td><td>December 5, 2026</td></tr>
@@ -38,35 +48,40 @@
         </tbody>
       </table>
     </div>
+    <p class="note">Note: Dates come from the client's site plan, so some events may have passed.</p>
   </section>
-  <section class="concerts">
-    <h2>Concerts</h2>
-    <p>BYU-I has lots of talented students, teachers, and guest musicians. Live music can be really fun to hear with friends.</p>
-    <a href="https://www.byui.edu/performing-visual-arts/event-list#music-events" target="_blank" rel="noopener noreferrer">Check out music events</a>
-  </section>
-  <section class="byui-activities" aria-label="Other activities">
-    <article class="activity-box dancing">
-      <h2>Dancing</h2>
-      <p>There are country, Latin, and ballroom dances on campus. You can learn something new and have fun with friends!</p>
-      <img src="../prall/images/dancing-original.png" width="623" height="557" alt="Blue silhouettes of people dancing under lights" loading="lazy">
-      <p>Check the campus calendar for this week's dance times.</p>
-    </article>
-    <article class="activity-box games">
-      <h2>Crazy Fun</h2>
-      <p>There are also game nights, roller skating, laser tag, and sports at BYU-I. It's a great way to meet people.</p>
-      <p>Want to play a sport? You can join one of the <a href="https://www.imleagues.com/spa/intramural/c253b98991dd43e689d28b55ff8f0f85/home" target="_blank" rel="noopener noreferrer">intramural sports groups</a>.</p>
-    </article>
-  </section>
-  <section class="crossroads">
-    <div class="crossroads-sign" aria-hidden="true">↗</div>
-    <div>
-      <h2>The Crossroads</h2>
-      <p>If you're hungry during the week, stop by the Crossroads for something to eat. It's also a good place to run into friends between classes.</p>
+
+  <section class="content-section">
+    <div class="section-heading"><p class="eyebrow">MORE THAN CLASSES</p><h2>Campus activities</h2></div>
+    <div class="activity-grid">
+      <article class="activity-card">
+        <div class="card-icon">♫</div>
+        <h3>Concerts</h3>
+        <p>Check out live music from BYU-I students, teachers, and guest performers.</p>
+        <a href="https://www.byui.edu/performing-visual-arts/event-list#music-events" target="_blank" rel="noopener noreferrer">Find concerts →</a>
+      </article>
+      <article class="activity-card dancing-card">
+        <img src="../prall/images/dancing-original.png" alt="Blue silhouettes of people dancing under lights" width="623" height="557" loading="lazy">
+        <h3>Dancing</h3>
+        <p>Try country, Latin, or ballroom dancing. You don't need to be an expert to have fun!</p>
+      </article>
+      <article class="activity-card">
+        <div class="card-icon">★</div>
+        <h3>Games &amp; sports</h3>
+        <p>Go to game nights, try roller skating, or join an intramural sports team.</p>
+        <a href="https://www.imleagues.com/spa/intramural/c253b98991dd43e689d28b55ff8f0f85/home" target="_blank" rel="noopener noreferrer">Find sports →</a>
+      </article>
     </div>
   </section>
-</main>
-<footer>
-  <div class="footer-inner"><div><strong>Rexburg Fun</strong><p>A WDD130 website project</p></div><div class="footer-links"><a href="index.html">Home</a><a href="local.html">Local Places</a></div></div>
-</footer>
-</body>
-</html>
+
+  <section class="bottom-highlight">
+    <div><p class="eyebrow">HUNGRY?</p><h2>Hang out at the Crossroads</h2><p>Grab something to eat between classes or meet up with friends. It's an easy place to take a break.</p></div>
+    <div class="highlight-icon" aria-hidden="true">☕</div>
+  </section>
+</main><footer class="site-footer">
+  <div class="footer-content">
+    <div><strong>Rexburg Fun!</strong><p>Fun ideas for students, visitors, and locals.</p></div>
+    <div class="footer-links"><a href="index.html">Home</a><a href="byui.html">BYU-I</a><a href="local.html">Local</a></div>
+  </div>
+  <p class="copyright">© 2026 Rexburg Fun · WDD130 student project</p>
+</footer></body></html>

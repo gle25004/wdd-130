@@ -1,101 +1,176 @@
-@import url('https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap');
+/* Rexburg Fun - WDD130 website */
+/* A colorful, simple website made with basic HTML and CSS */
 
-/* Rexburg Fun - wireframe version for WDD130 */
-/* Colors from Corbin's site plan */
 * { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
 body {
   margin: 0;
-  background: #ffeedb;
-  color: #302c29;
-  font-family: Georgia, 'Times New Roman', serif;
+  background: #fffaf0;
+  color: #263d35;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
   line-height: 1.6;
 }
-h1, h2, h3, .site-title { font-family: 'Racing Sans One', Georgia, serif; font-weight: normal; }
-h1 { font-size: 44px; margin: 8px 0 12px; }
-h2 { font-size: 30px; margin: 0 0 10px; }
-h3 { font-size: 23px; margin: 0 0 7px; }
-a { color: #842e39; }
-a:hover { color: #5b1c24; }
-a:focus-visible { outline: 3px solid #993139; outline-offset: 3px; }
-header, footer { background: #61c9a8; }
-header { border-bottom: 3px solid #368f75; }
-.header-inside { max-width: 1010px; margin: auto; padding: 10px 24px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-.site-title { display: flex; align-items: center; gap: 10px; color: #173d31; text-decoration: none; font-size: 29px; }
-.site-title img { width: 49px; height: 49px; object-fit: contain; }
-nav { display: flex; gap: 10px; }
-nav a { padding: 7px 13px; color: #163d32; font: bold 17px Arial, sans-serif; text-decoration: none; }
-nav a:hover, nav a[aria-current="page"] { background: #d9f7ea; color: #1f4b40; text-decoration: underline; }
-main { max-width: 1010px; background: #fffdf7; margin: 0 auto; padding: 28px 38px 55px; min-height: 72vh; border-left: 1px solid #e6d9c4; border-right: 1px solid #e6d9c4; }
-.center { text-align: center; }
-.page-title { text-align: center; }
-.subtitle { text-align: center; margin-top: -3px; }
-.photo-credit { font-size: 12px; color: #665c51; }
-section { margin-bottom: 36px; }
-footer { border-top: 3px solid #368f75; padding: 25px 15px; text-align: center; }
-.footer-inner { max-width: 1000px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-.footer-inner p { margin: 4px 0; }
-.footer-links a { margin-left: 15px; color: #154537; }
 
-/* Home layout: large image, welcome paragraph, and two columns */
-.home-hero { max-width: 760px; margin: 0 auto 8px; height: 330px; position: relative; border: 3px solid #aa8f66; }
-.home-hero img { display: block; width: 100%; height: 100%; object-fit: cover; filter: brightness(.75); }
-.home-hero h1 { position: absolute; inset: 0; display: flex; justify-content: center; align-items: center; color: white; text-shadow: 2px 2px 5px #222; font-size: 72px; margin: 0; }
-.home-welcome { max-width: 790px; margin: 34px auto 43px; }
-.home-welcome h2 { text-align: center; }
-.home-welcome ul { max-width: 380px; margin: 15px auto; }
-.home-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: start; }
-.home-card { border: 2px solid #c8b39a; padding: 16px; background: #fff6e9; }
-.home-card img { display: block; width: 100%; height: 200px; object-fit: cover; margin-bottom: 15px; }
-.home-card .byui-logo { object-fit: contain; padding: 12px; background: white; }
-.home-card.local { margin-top: 52px; border-color: #993139; }
-.home-card p { margin: 0 0 12px; }
+img { max-width: 100%; }
+a { color: #873b4b; }
+a:hover { color: #5e2430; }
+a:focus-visible { outline: 3px solid #873b4b; outline-offset: 3px; }
 
-/* BYU-I layout: intro/table, concerts, two activity boxes, Crossroads */
-.byui-top { display: grid; grid-template-columns: 1fr 1.05fr; gap: 26px; align-items: start; margin-top: 34px; }
-.byui-top p { margin-top: 0; }
-.table-scroll { overflow-x: auto; }
-table { width: 100%; border-collapse: collapse; background: white; font-size: 14px; }
-th, td { border: 1px solid #aa8f66; padding: 8px; text-align: left; }
-th { background: #c5eedf; }
-tr:nth-child(even) { background: #fff4e7; }
-.small-note { font-size: 13px; color: #5e534d; }
-.concerts { margin: 30px auto 22px; max-width: 560px; text-align: center; background: #f5e3e4; border: 2px solid #993139; padding: 16px 24px; }
-.byui-activities { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: stretch; }
-.activity-box { padding: 20px; border: 2px solid #c6b7a3; background: #fff7e9; }
-.activity-box.dancing { border-color: #61c9a8; background: #e6f7ef; }
-.activity-box.games { border-color: #993139; background: #f7e9e8; }
-.activity-box img { width: 100%; max-height: 235px; object-fit: contain; display: block; background: white; border: 1px solid #decbb1; margin: 12px 0 14px; }
-.crossroads { display: grid; grid-template-columns: 165px 1fr; gap: 25px; align-items: center; border: 2px solid #aa8f66; background: #fff6e9; padding: 20px; }
-.crossroads-sign { display: grid; place-items: center; width: 145px; height: 145px; background: white; font-size: 65px; color: #3a4742; border: 1px solid #d4c4ad; }
-
-/* Local layout: title/image, lists in 2 columns, food, Idaho Falls */
-.local-header { border: 2px solid #aa8f66; background: #fff5e5; padding: 8px 12px; margin-bottom: 20px; }
-.local-header h1 { margin: 3px 0; text-align: center; }
-.local-main-image { display: block; width: 100%; max-width: 780px; height: auto; max-height: 305px; object-fit: contain; margin: 0 auto; background: #d8e7f4; border: 2px solid #aa8f66; }
-.local-intro { margin: 25px auto 32px; max-width: 850px; }
-.local-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 32px; }
-.local-section { background: #fff8ec; border: 1px solid #d1bea0; padding: 18px 22px; }
-.local-section ul { list-style: none; padding: 0; margin: 0; }
-.local-section li { margin: 6px 0; }
-.food { border: 2px solid #aa8f66; background: #fff8ec; padding: 19px 25px; }
-.food-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
-.food-lists ul { list-style: none; margin: 0; padding: 0; }
-.food-lists li { margin: 4px 0; }
-.idaho-falls { display: grid; grid-template-columns: 230px 1fr; align-items: center; gap: 25px; padding: 20px; border: 2px solid #993139; background: #fff4e8; }
-.idaho-falls img { display: block; width: 100%; height: 190px; object-fit: cover; border: 1px solid #b9a48d; }
-
-@media (max-width: 720px) {
-  .header-inside { flex-direction: column; gap: 5px; }
-  nav { flex-wrap: wrap; justify-content: center; }
-  main { padding: 24px 17px 40px; }
-  h1 { font-size: 35px; }
-  .home-hero { height: 230px; }
-  .home-hero h1 { font-size: 50px; }
-  .home-columns, .byui-top, .byui-activities, .local-grid, .food-lists, .idaho-falls { grid-template-columns: 1fr; }
-  .home-card.local { margin-top: 0; }
-  .crossroads { grid-template-columns: 1fr; }
-  .crossroads-sign { margin: auto; }
-  .footer-inner { flex-direction: column; }
-  .footer-links a { margin: 0 7px; }
-  .idaho-falls img { max-width: 260px; }
+h1, h2, h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.18;
+  margin-top: 0;
 }
+
+h1 { font-size: 48px; margin-bottom: 20px; }
+h2 { font-size: 34px; margin-bottom: 12px; }
+h3 { font-size: 23px; margin-bottom: 10px; }
+p { margin-top: 0; }
+
+.container { max-width: 1060px; margin: 0 auto; padding-left: 24px; padding-right: 24px; }
+
+/* Header */
+.site-header { background: #a9e4ce; border-bottom: 3px solid #70c5a8; }
+.nav-container {
+  max-width: 1060px; margin: auto; padding: 15px 24px;
+  display: flex; justify-content: space-between; align-items: center; gap: 20px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: #20463a; font-size: 25px; font-weight: bold; }
+.brand strong { color: #943b51; }
+.brand:hover { color: #20463a; }
+.brand img { object-fit: contain; width: 43px; height: 43px; }
+nav { display: flex; gap: 6px; }
+nav a { color: #1d493a; padding: 9px 13px; border-radius: 7px; font-weight: bold; text-decoration: none; font-size: 15px; }
+nav a[aria-current="page"], nav a:hover { background: #f8fff8; color: #873b4b; }
+
+/* Shared buttons and headings */
+.eyebrow { color: #93445b; font-size: 12px; font-weight: bold; letter-spacing: 2px; margin-bottom: 11px; }
+.button { display: inline-block; background: #26785d; color: white; padding: 12px 20px; font-weight: bold; text-decoration: none; border-radius: 7px; }
+.button:hover { background: #16533d; color: white; }
+.simple-link { font-weight: bold; text-decoration: none; }
+.section-heading { margin-bottom: 24px; }
+.section-heading p:last-child { color: #586961; max-width: 740px; }
+
+/* Home hero */
+.hero { display: grid; grid-template-columns: 1fr 1fr; gap: 38px; align-items: center; padding-top: 52px; padding-bottom: 50px; }
+.hero h1 { font-size: 50px; }
+.hero h1 span, .page-top h1 span { color: #a54456; }
+.hero-text { padding: 10px 0; }
+.hero-lead { font-weight: bold; font-size: 19px; }
+.hero-text > p:not(.eyebrow) { color: #465a50; }
+.hero-buttons { display: flex; align-items: center; gap: 17px; flex-wrap: wrap; margin-top: 25px; }
+.hero-photo { margin: 0; }
+.hero-photo img { width: 100%; height: 355px; object-fit: cover; border-radius: 13px; display: block; border: 5px solid white; box-shadow: 0 5px 16px #00000018; }
+.hero-photo figcaption { font-size: 12px; color: #6e746d; text-align: right; margin-top: 6px; }
+.hero-photo figcaption a { color: inherit; }
+
+/* Welcome and feature cards */
+.welcome { border-top: 2px solid #e7dccb; padding-top: 40px; padding-bottom: 50px; display: grid; grid-template-columns: 1fr 1.3fr; gap: 45px; }
+.welcome p { color: #46564e; }
+.explore-bg { background: #edf5ed; padding: 60px 0 70px; border-top: 1px solid #d6e5d9; border-bottom: 1px solid #d6e5d9; }
+.center-heading { text-align: center; margin-bottom: 31px; }
+.center-heading p:last-child { color: #586961; margin-bottom: 0; }
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; }
+.feature-card { background: white; border: 1px solid #dce5db; border-radius: 12px; overflow: hidden; }
+.feature-picture { display: flex; height: 235px; align-items: center; justify-content: center; overflow: hidden; }
+.feature-picture img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.byui-picture { background: #d8eaf0; padding: 30px; }
+.byui-picture img { width: min(290px, 100%); height: auto; max-height: 200px; object-fit: contain; background: white; border: 2px solid #c4dbe7; }
+.local-picture { background: #ebecf7; }
+.local-picture img { object-fit: cover; }
+.feature-copy { padding: 23px 26px 28px; }
+.card-tag { font-size: 12px; letter-spacing: 1.4px; font-weight: bold; color: #8d4657; margin-bottom: 8px; }
+.feature-copy p:not(.card-tag) { color: #53655b; }
+.card-button { display: inline-block; background: #a9e4ce; color: #194c38; text-decoration: none; padding: 10px 14px; border-radius: 6px; font-weight: bold; margin-top: 7px; }
+.card-button:hover { background: #84d2b5; color: #194c38; }
+.tip { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding-top: 45px; padding-bottom: 52px; }
+.tip h2 { font-size: 28px; }
+.tip p { margin-bottom: 0; color: #52665c; max-width: 480px; }
+.tip-list { display: flex; gap: 10px; flex-wrap: wrap; }
+.tip-list span { background: #ffe9bc; color: #65411c; padding: 8px 12px; border-radius: 7px; font-weight: bold; font-size: 13px; }
+
+/* Inside pages */
+.inside-page { padding-top: 40px; padding-bottom: 65px; }
+.page-top { display: grid; grid-template-columns: 1.04fr 0.96fr; align-items: center; gap: 28px; background: #e8f3ee; border: 1px solid #d8e5dd; border-radius: 12px; padding: 37px; margin-bottom: 54px; }
+.page-top h1 { font-size: 43px; }
+.page-top p:not(.eyebrow) { color: #4f6058; }
+.page-top .button { margin-top: 8px; }
+.page-top-picture { border-radius: 9px; overflow: hidden; }
+.page-top-picture img { display: block; width: 100%; max-height: 285px; object-fit: contain; }
+.logo-background { background: white; border: 2px solid #d6e2db; padding: 22px; }
+.local-top { background: #f4e5e2; }
+.local-top-picture { background: #fff; border: 3px solid #fff; }
+.local-top-picture img { object-fit: cover; min-height: 245px; }
+.content-section { margin-top: 55px; margin-bottom: 50px; }
+.table-wrap { overflow-x: auto; border: 1px solid #d8dfd4; border-radius: 8px; background: white; }
+table { width: 100%; border-collapse: collapse; min-width: 460px; }
+th { background: #a9e4ce; color: #1f493b; text-align: left; }
+th, td { padding: 13px 16px; border-bottom: 1px solid #e0e7df; }
+tbody tr:nth-child(even) { background: #f8faf7; }
+.note { font-size: 13px; color: #657169; margin: 10px 0 0; }
+
+/* Activity cards */
+.activity-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 17px; }
+.activity-card, .list-card { background: white; border: 1px solid #dfded6; border-radius: 10px; padding: 23px; }
+.activity-card p, .list-card p { color: #526359; }
+.activity-card a, .list-card a { font-weight: bold; }
+.card-icon { background: #fbe9c0; color: #82465b; border-radius: 9px; width: 55px; height: 55px; display: flex; align-items: center; justify-content: center; font-size: 31px; margin-bottom: 19px; }
+.dancing-card { border-color: #a1c6e4; background: #f2f7fc; }
+.dancing-card img { width: 100%; height: 160px; object-fit: contain; background: white; border: 1px solid #cddced; border-radius: 7px; margin-bottom: 18px; display: block; }
+.bottom-highlight { background: #ffe8c0; border-radius: 12px; padding: 27px 36px; display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+.bottom-highlight h2 { font-size: 29px; margin-bottom: 8px; }
+.bottom-highlight p:last-child { max-width: 600px; margin-bottom: 0; }
+.highlight-icon { font-size: 67px; line-height: 1; }
+
+/* Local page lists and food */
+.local-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.list-card h3 { margin-bottom: 13px; }
+.list-card ul { padding-left: 20px; margin: 0 0 12px; }
+.list-card li { margin-bottom: 5px; }
+.food-section { background: #f1f5e9; border: 1px solid #e0e8d5; border-radius: 12px; padding: 28px 32px; }
+.food-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.food-grid ul { margin: 0; padding-left: 22px; }
+.food-grid li { margin-bottom: 8px; }
+.idaho-falls { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; background: #e8f3ee; border-radius: 12px; padding: 24px; }
+.idaho-falls img { width: 100%; height: 240px; display: block; object-fit: cover; border-radius: 8px; }
+.idaho-falls h2 { font-size: 29px; }
+.idaho-falls .button { margin-top: 8px; }
+
+/* Footer */
+.site-footer { background: #9cdbc5; border-top: 3px solid #70c5a8; padding: 28px 24px 14px; }
+.footer-content { max-width: 1012px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 22px; }
+.footer-content strong { font-size: 21px; }
+.footer-content p { margin-bottom: 0; font-size: 14px; }
+.footer-links { display: flex; gap: 20px; }
+.footer-links a { color: #184c3d; font-weight: bold; text-decoration: none; }
+.copyright { max-width: 1012px; margin: 20px auto 0; padding-top: 12px; border-top: 1px solid #77bea4; text-align: center; font-size: 12px; color: #315848; }
+
+@media (max-width: 750px) {
+  .nav-container { flex-direction: column; gap: 8px; }
+  nav { flex-wrap: wrap; justify-content: center; }
+  nav a { padding: 7px 10px; font-size: 14px; }
+  .container { padding-left: 17px; padding-right: 17px; }
+  .hero { grid-template-columns: 1fr; gap: 20px; padding-top: 34px; }
+  .hero h1 { font-size: 40px; }
+  .hero-photo img { height: 260px; }
+  .welcome { grid-template-columns: 1fr; gap: 7px; padding-top: 25px; padding-bottom: 32px; }
+  .feature-grid, .activity-grid, .local-grid, .food-grid, .idaho-falls { grid-template-columns: 1fr; }
+  .explore-bg { padding: 43px 0; }
+  .tip { flex-direction: column; align-items: flex-start; }
+  .page-top { grid-template-columns: 1fr; padding: 24px; }
+  .page-top h1 { font-size: 36px; }
+  .inside-page { padding-top: 24px; }
+  .activity-card { padding: 19px; }
+  .dancing-card img { height: 210px; }
+  .idaho-falls img { height: 225px; }
+  .footer-content { flex-direction: column; align-items: flex-start; }
+  .footer-links { gap: 15px; }
+  .bottom-highlight { padding: 25px; }
+  .highlight-icon { display: none; }
+  h2 { font-size: 29px; }
+  .feature-picture { height: 205px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
