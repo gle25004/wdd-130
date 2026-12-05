@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap');
+
+/* Rexburg Fun - wireframe version for WDD130 */
+/* Colors from Corbin's site plan */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #ffeedb;
+  color: #302c29;
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.6;
+}
+h1, h2, h3, .site-title { font-family: 'Racing Sans One', Georgia, serif; font-weight: normal; }
+h1 { font-size: 44px; margin: 8px 0 12px; }
+h2 { font-size: 30px; margin: 0 0 10px; }
+h3 { font-size: 23px; margin: 0 0 7px; }
+a { color: #842e39; }
+a:hover { color: #5b1c24; }
+a:focus-visible { outline: 3px solid #993139; outline-offset: 3px; }
+header, footer { background: #61c9a8; }
+header { border-bottom: 3px solid #368f75; }
+.header-inside { max-width: 1010px; margin: auto; padding: 10px 24px; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.site-title { display: flex; align-items: center; gap: 10px; color: #173d31; text-decoration: none; font-size: 29px; }
+.site-title img { width: 49px; height: 49px; object-fit: contain; }
+nav { display: flex; gap: 10px; }
+nav a { padding: 7px 13px; color: #163d32; font: bold 17px Arial, sans-serif; text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { background: #d9f7ea; color: #1f4b40; text-decoration: underline; }
+main { max-width: 1010px; background: #fffdf7; margin: 0 auto; padding: 28px 38px 55px; min-height: 72vh; border-left: 1px solid #e6d9c4; border-right: 1px solid #e6d9c4; }
+.center { text-align: center; }
+.page-title { text-align: center; }
+.subtitle { text-align: center; margin-top: -3px; }
+.photo-credit { font-size: 12px; color: #665c51; }
+section { margin-bottom: 36px; }
+footer { border-top: 3px solid #368f75; padding: 25px 15px; text-align: center; }
+.footer-inner { max-width: 1000px; margin: auto; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+.footer-inner p { margin: 4px 0; }
+.footer-links a { margin-left: 15px; color: #154537; }
+
+/* Home layout: large image, welcome paragraph, and two columns */
+.home-hero { max-width: 760px; margin: 0 auto 8px; height: 330px; position: relative; border: 3px solid #aa8f66; }
+.home-hero img { display: block; width: 100%; height: 100%; object-fit: cover; filter: brightness(.75); }
+.home-hero h1 { position: absolute; inset: 0; display: flex; justify-content: center; align-items: center; color: white; text-shadow: 2px 2px 5px #222; font-size: 72px; margin: 0; }
+.home-welcome { max-width: 790px; margin: 34px auto 43px; }
+.home-welcome h2 { text-align: center; }
+.home-welcome ul { max-width: 380px; margin: 15px auto; }
+.home-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: start; }
+.home-card { border: 2px solid #c8b39a; padding: 16px; background: #fff6e9; }
+.home-card img { display: block; width: 100%; height: 200px; object-fit: cover; margin-bottom: 15px; }
+.home-card .byui-logo { object-fit: contain; padding: 12px; background: white; }
+.home-card.local { margin-top: 52px; border-color: #993139; }
+.home-card p { margin: 0 0 12px; }
+
+/* BYU-I layout: intro/table, concerts, two activity boxes, Crossroads */
+.byui-top { display: grid; grid-template-columns: 1fr 1.05fr; gap: 26px; align-items: start; margin-top: 34px; }
+.byui-top p { margin-top: 0; }
+.table-scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: white; font-size: 14px; }
+th, td { border: 1px solid #aa8f66; padding: 8px; text-align: left; }
+th { background: #c5eedf; }
+tr:nth-child(even) { background: #fff4e7; }
+.small-note { font-size: 13px; color: #5e534d; }
+.concerts { margin: 30px auto 22px; max-width: 560px; text-align: center; background: #f5e3e4; border: 2px solid #993139; padding: 16px 24px; }
+.byui-activities { display: grid; grid-template-columns: 1fr 1fr; gap: 25px; align-items: stretch; }
+.activity-box { padding: 20px; border: 2px solid #c6b7a3; background: #fff7e9; }
+.activity-box.dancing { border-color: #61c9a8; background: #e6f7ef; }
+.activity-box.games { border-color: #993139; background: #f7e9e8; }
+.activity-box img { width: 100%; max-height: 235px; object-fit: contain; display: block; background: white; border: 1px solid #decbb1; margin: 12px 0 14px; }
+.crossroads { display: grid; grid-template-columns: 165px 1fr; gap: 25px; align-items: center; border: 2px solid #aa8f66; background: #fff6e9; padding: 20px; }
+.crossroads-sign { display: grid; place-items: center; width: 145px; height: 145px; background: white; font-size: 65px; color: #3a4742; border: 1px solid #d4c4ad; }
+
+/* Local layout: title/image, lists in 2 columns, food, Idaho Falls */
+.local-header { border: 2px solid #aa8f66; background: #fff5e5; padding: 8px 12px; margin-bottom: 20px; }
+.local-header h1 { margin: 3px 0; text-align: center; }
+.local-main-image { display: block; width: 100%; max-width: 780px; height: auto; max-height: 305px; object-fit: contain; margin: 0 auto; background: #d8e7f4; border: 2px solid #aa8f66; }
+.local-intro { margin: 25px auto 32px; max-width: 850px; }
+.local-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 32px; }
+.local-section { background: #fff8ec; border: 1px solid #d1bea0; padding: 18px 22px; }
+.local-section ul { list-style: none; padding: 0; margin: 0; }
+.local-section li { margin: 6px 0; }
+.food { border: 2px solid #aa8f66; background: #fff8ec; padding: 19px 25px; }
+.food-lists { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.food-lists ul { list-style: none; margin: 0; padding: 0; }
+.food-lists li { margin: 4px 0; }
+.idaho-falls { display: grid; grid-template-columns: 230px 1fr; align-items: center; gap: 25px; padding: 20px; border: 2px solid #993139; background: #fff4e8; }
+.idaho-falls img { display: block; width: 100%; height: 190px; object-fit: cover; border: 1px solid #b9a48d; }
+
+@media (max-width: 720px) {
+  .header-inside { flex-direction: column; gap: 5px; }
+  nav { flex-wrap: wrap; justify-content: center; }
+  main { padding: 24px 17px 40px; }
+  h1 { font-size: 35px; }
+  .home-hero { height: 230px; }
+  .home-hero h1 { font-size: 50px; }
+  .home-columns, .byui-top, .byui-activities, .local-grid, .food-lists, .idaho-falls { grid-template-columns: 1fr; }
+  .home-card.local { margin-top: 0; }
+  .crossroads { grid-template-columns: 1fr; }
+  .crossroads-sign { margin: auto; }
+  .footer-inner { flex-direction: column; }
+  .footer-links a { margin: 0 7px; }
+  .idaho-falls img { max-width: 260px; }
+}
