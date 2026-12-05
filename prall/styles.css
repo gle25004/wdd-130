@@ -124,7 +124,10 @@ h3 {
 }
 
 .local-photo {
-  height: 320px;
+  height: auto;
+  max-height: 500px;
+  object-fit: contain;
+  background-color: #e9f4f8;
 }
 
 .photo-credit {
@@ -308,4 +311,15 @@ footer a {
   .card img {
     height: 200px;
   }
+}
+
+/* Keep the dancing picture inside its activity box */
+.dancing-photo {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border: 1px solid #d4c1a4;
+  margin: 10px 0 15px;
 }
