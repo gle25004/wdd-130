@@ -323,3 +323,35 @@ footer a {
   border: 1px solid #d4c1a4;
   margin: 10px 0 15px;
 }
+
+/* Pictures from Corbin's site plan for Crossroads and Idaho Falls */
+.picture-section {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.picture-section .info-photo {
+  display: block;
+  width: 185px;
+  max-width: 40%;
+  height: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+  background-color: white;
+  border: 1px solid #d4c1a4;
+}
+.crossroads-section .info-photo {
+  width: 150px;
+}
+.idaho-falls-section .info-photo {
+  width: 185px;
+}
+@media (max-width: 700px) {
+  .picture-section {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .picture-section .info-photo {
+    max-width: 100%;
+  }
+}
