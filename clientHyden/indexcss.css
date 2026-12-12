@@ -1,0 +1,126 @@
+/* My Oahu Guide - small final cleanup while keeping the original colors and layout */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+    margin: 0;
+    background-color: #f6f1e7;
+    color: #24343d;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+a { color: #0a5e74; }
+a:hover { color: #08475b; }
+a:focus-visible { outline: 3px solid #f2b75d; outline-offset: 3px; }
+
+/* Keep the original teal header, but with neater spacing and readable links */
+header {
+    background-color: #0b617a;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 12px max(22px, calc((100vw - 1100px) / 2));
+    border-bottom: 3px solid #65b8ad;
+}
+.logoTitle { display: flex; align-items: center; gap: 14px; }
+.logoTitle h2 { font-size: 23px; line-height: 1.2; margin: 0; color: white; }
+.logo { display: block; width: auto; height: 63px; border: none; border-radius: 5px; }
+header nav { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 6px; }
+header nav a {
+    color: white;
+    padding: 9px 13px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+}
+header nav a:hover, header nav a[aria-current="page"] {
+    color: #103b49;
+    background: #d9efeb;
+}
+
+main { width: min(100% - 40px, 1100px); margin: 30px auto 40px; }
+h1 { color: #0b5266; margin-top: 12px; margin-bottom: 18px; line-height: 1.25; }
+h2 { color: #0b5266; line-height: 1.3; }
+main > p { max-width: 880px; }
+main img {
+    display: block;
+    max-width: 100%;
+    border: 1px solid #88c8bb;
+    border-radius: 7px;
+}
+
+/* Home: same photo-left / text-right arrangement */
+.welcome { display: grid; grid-template-columns: 1.5fr 1fr; gap: 28px; align-items: center; }
+.oahuCoast img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.welcomeOahu { padding: 8px 3px; }
+.welcomeOahu h1 { margin-top: 0; }
+.welcomeOahu p { margin-bottom: 24px; }
+.beachesButton {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #f2b75d;
+    color: #1e302d;
+    border: 1px solid #c8903e;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+}
+.beachesButton:hover { background: #eaa94a; color: #1e302d; }
+.explaoring { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.beach, .activity { min-width: 0; }
+.explaoring img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.explaoring .home-note { grid-column: 1 / -1; }
+.home-note { padding: 1px 16px; background: #fffaf1; border-left: 4px solid #65b8ad; border-radius: 4px; }
+
+/* Beaches and Things to Do: same alternating photos and text */
+.waimeaBay, .lanikaiBeaches {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+    margin: 30px 0;
+    padding: 16px;
+    background: #fffaf3;
+    border: 1px solid #e2d9c9;
+    border-radius: 9px;
+}
+.waimeaBay h2, .lanikaiBeaches h2 { margin-top: 0; }
+.rightimg, .leftimg { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.txt { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin: 25px 0; }
+.righttxt, .lefttxt { padding: 17px 20px; background: #fffaf3; border: 1px solid #e2d9c9; border-radius: 8px; }
+.righttxt h2, .lefttxt h2 { margin-top: 0; }
+
+/* Teal footer from the original site */
+footer {
+    background: #0b617a;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 40px;
+    padding: 22px max(22px, calc((100vw - 1100px) / 2));
+    border-top: 3px solid #65b8ad;
+}
+.footerInfo h3 { margin: 0; }
+.footerInfo p { margin: 4px 0 0; }
+.footerNav { display: flex; flex-wrap: wrap; gap: 19px; }
+.footerNav a { color: white; text-decoration: none; }
+.footerNav a:hover { color: white; text-decoration: underline; }
+
+/* Let everything fit on phones without horizontal scrolling */
+@media (max-width: 760px) {
+    header, footer { flex-direction: column; text-align: center; padding: 15px 20px; }
+    header nav { justify-content: center; }
+    main { width: min(100% - 30px, 1100px); margin-top: 22px; }
+    .welcome, .explaoring, .waimeaBay, .lanikaiBeaches, .txt { grid-template-columns: 1fr; }
+    .welcome { gap: 15px; }
+    .welcomeOahu { padding: 0; }
+    .lanikaiBeaches > img { grid-row: 1; }
+    .waimeaBay, .lanikaiBeaches { gap: 14px; padding: 13px; }
+    .explaoring .home-note { grid-column: auto; }
+    .footerNav { justify-content: center; }
+}
